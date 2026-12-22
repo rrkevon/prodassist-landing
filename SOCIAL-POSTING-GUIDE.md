@@ -4,7 +4,7 @@ Use this with [SOCIAL-DRAFTS.md](SOCIAL-DRAFTS.md). Images to attach are in **`s
 
 **Primary link (most posts):** https://rrkevon.github.io/prodassist-landing/  
 **Closed testers:** https://rozhawebdesigns.com/technologies/Android-testings-rozha-apps/  
-**Long walkthrough:** https://rozhawebdesigns.com/technologies/prodassist/v2/
+**Long walkthrough:** https://rozhawebdesigns.com/technologies/prodassist/v3/
 
 ---
 
@@ -48,7 +48,7 @@ ProdAssist brings cinema-style controls to Android — ISO, shutter, white balan
 On Windows, the companion turns your phone into a webcam for meetings and streaming.
 
 Learn more: https://rrkevon.github.io/prodassist-landing/
-Walkthrough: https://rozhawebdesigns.com/technologies/prodassist/v2/
+Walkthrough: https://rozhawebdesigns.com/technologies/prodassist/v3/
 ```
 
 ### Instagram feed

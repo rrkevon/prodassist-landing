@@ -26,7 +26,7 @@ Copy, tweak, attach a screenshot from `docs/assets/phone-01-hero.png` or store a
 ProdAssist brings cinema-style controls to Android: ISO, shutter, white balance, zebras, Extra Cam mixing, and program HDMI out. On Windows, the companion outputs your phone as a webcam for meetings and streaming.
 
 Get it: https://rrkevon.github.io/prodassist-landing/  
-Full walkthrough: https://rozhawebdesigns.com/technologies/prodassist/v2/
+Full walkthrough: https://rozhawebdesigns.com/technologies/prodassist/v3/
 
 ---
 

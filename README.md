@@ -11,7 +11,7 @@ Marketing page for **ProdAssist** (`com.rozhaustech.prodassist`). This repo is *
 | Google Play (public) | https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist |
 | Closed test (direct) | https://play.google.com/apps/testing/com.rozhaustech.prodassist |
 | Tester opt-in (Rozha apps, no CoreSwitch) | https://rozhawebdesigns.com/technologies/Android-testings-rozha-apps/ |
-| Full feature guide | https://rozhawebdesigns.com/technologies/prodassist/v2/ |
+| Full feature guide | https://rozhawebdesigns.com/technologies/prodassist/v3/ |
 | Windows companion | https://rozhawebdesigns.com/technologies/prodassist/companion/ |
 
 ## Also on the web

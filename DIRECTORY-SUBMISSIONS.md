@@ -4,7 +4,7 @@ Copy-paste fields for AlternativeTo, Slant, and similar sites. **Official websit
 
 **Play Store:** `https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist`  
 **Icon (512):** use `social-export/profile-icon-512.png` or `docs/assets/icon-512.png`  
-**Screenshots:** `docs/assets/phone-02-viewfinder.png`, `phone-01-hero.png`, `phone-07-companion.png`
+**Screenshots:** `docs/assets/product-viewfinder.jpg`, `app-dof.jpg`, `app-studio.jpg`, `product-mixer.jpg`, `product-stream.jpg` (the old `phone-*.png` shots show scenery; don't use them)
 
 ---
 
@@ -27,11 +27,11 @@ Open: **User menu → Suggest new application** → https://alternativeto.net/ma
 | **Name** | ProdAssist |
 | **Website** | https://rrkevon.github.io/prodassist-landing/ |
 | **Short description** | Pro manual camera for Android with monitoring, HDMI, RTMP, and a Windows companion that outputs your phone as a webcam for OBS, Zoom, and Teams. |
-| **Full description** | ProdAssist turns an Android phone into a controllable cinema-style camera: manual ISO, shutter, white balance, and focus; histograms, zebras, and focus peaking; beauty and live graphics; Extra Cam mixer; HDMI program out; RTMP streaming; and phone remotes. A Windows companion app lets whichever phone is on air appear as a webcam in OBS, Zoom, Microsoft Teams, and other desktop apps. Free tier with optional Pro and Studio subscriptions. By Rozha's Technologies. Package: com.rozhaustech.prodassist. |
+| **Full description** | ProdAssist turns an Android phone into a controllable cinema-style camera: manual ISO, shutter, white balance, and focus; histograms, zebras, false color, waveform and focus peaking; depth of field and live graphics; Extra Cam mixer; HDMI program out; RTMP streaming; and phone remotes. A Windows companion app lets whichever phone is on air appear as a webcam in OBS, Zoom, Microsoft Teams, and other desktop apps. Free tier with optional Pro and Studio subscriptions. By Rozha's Tech. Package: com.rozhaustech.prodassist. |
 | **Platforms** | Android, Windows |
 | **License / pricing** | Freemium (free + optional subscription) |
 | **Tags** | camera, webcam, obs, streaming, rtmp, video-recording, manual-camera, live-streaming, hdmi, content-creation |
-| **Author / company** | Rozha's Technologies |
+| **Author / company** | Rozha's Tech |
 | **Support / contact** | rozharichardson@gmail.com |
 
 **Live listing (2026-11):** https://alternativeto.net/software/prodassist/

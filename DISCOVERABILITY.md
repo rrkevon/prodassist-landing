@@ -43,7 +43,7 @@ Add **ProdAssist as an alternative** on competitor pages (separate from “alter
 ## Optional listing fixes (AlternativeTo edit)
 
 - Google Play URL on ProdAssist page (form validation failed on first submit)
-- Author **Rozha's Technologies**, correct release date, uncheck inaccurate feature flags
+- Author **Rozha's Tech**, correct release date, uncheck inaccurate feature flags
 
 ## Needs your credentials
 

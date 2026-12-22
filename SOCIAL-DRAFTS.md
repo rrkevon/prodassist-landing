@@ -1,6 +1,6 @@
 # Social drafts — ProdAssist
 
-Copy, tweak, attach a screenshot from `docs/assets/phone-01-hero.png` or store assets. Link to **https://rrkevon.github.io/prodassist-landing/** unless noted.
+Copy, tweak, attach a screenshot from `docs/assets/product-viewfinder.jpg` or store assets. Link to **https://rrkevon.github.io/prodassist-landing/** unless noted.
 
 ---
 

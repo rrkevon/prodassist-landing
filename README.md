@@ -16,7 +16,7 @@ Marketing page for **ProdAssist** (`com.rozhaustech.prodassist`). This repo is *
 
 ## Also on the web
 
-- [Rozha's Technologies](https://rozhawebdesigns.com/technologies/)
+- [Rozha's Tech](https://rozhawebdesigns.com/technologies/)
 - [CoreSwitch](https://rozhawebdesigns.com/technologies/coreswitch/) (ATEM control — separate from this page)
 
 ## Repo layout

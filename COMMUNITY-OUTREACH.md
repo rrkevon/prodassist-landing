@@ -41,9 +41,9 @@ Feedback from people who shoot on phones welcome. Landing page has screenshots: 
 
 **Body:**
 
-**ProdAssist** (`com.rozhaustech.prodassist`) — manual camera controls, monitoring tools, beauty/graphics, Extra Cam mixer, HDMI out, RTMP, phone remotes. **Windows companion** outputs the live phone to OBS/Zoom/Teams as a webcam.
+**ProdAssist** (`com.rozhaustech.prodassist`) — manual camera controls, monitoring tools, depth of field, live graphics, Extra Cam mixer, HDMI out, RTMP, phone remotes. **Windows companion** outputs the live phone to OBS/Zoom/Teams as a webcam.
 
-Freemium (Pro/Studio subscriptions). I’m the developer (Rozha’s Technologies). Public Play listing + closed test opt-in linked from the landing page.
+Freemium (Pro/Studio subscriptions). I’m the developer (Rozha’s Tech). Public Play listing + closed test opt-in linked from the landing page.
 
 https://rrkevon.github.io/prodassist-landing/
 

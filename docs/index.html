@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ProdAssist — Pro camera controls for Android</title>
-  <meta name="description" content="ProdAssist turns your Android phone into a controllable cinema camera: manual exposure, monitoring tools, HDMI out, RTMP, Extra Cam mixer, and a Windows companion that acts as a webcam for OBS, Zoom, and Teams." />
-  <meta name="theme-color" content="#0f1419" />
+  <meta name="description" content="ProdAssist turns your Android phone into a pro camera: manual exposure, zebra, false color and waveform, depth of field, live graphics, an Extra Cam switcher, HDMI out, streaming to up to 8 RTMP destinations, and a Windows companion that makes it a webcam for OBS, Zoom, and Teams." />
+  <meta name="theme-color" content="#111317" />
   <link rel="icon" href="assets/icon-512.png" type="image/png" />
   <meta property="og:title" content="ProdAssist — Pro camera controls for Android" />
-  <meta property="og:description" content="Manual camera, live graphics, HDMI, RTMP, and a Windows webcam companion. Get ProdAssist on Google Play." />
+  <meta property="og:description" content="Manual camera, depth of field, live graphics, a phone switcher, HDMI, RTMP, and a Windows webcam companion. Free to start on Google Play." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rrkevon.github.io/prodassist-landing/" />
-  <meta property="og:image" content="https://rrkevon.github.io/prodassist-landing/assets/phone-02-viewfinder.png" />
+  <meta property="og:image" content="https://rrkevon.github.io/prodassist-landing/assets/product-viewfinder.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ProdAssist for Android" />
   <meta name="twitter:description" content="Cinema-style controls, streaming, and a Windows companion webcam." />
-  <meta name="twitter:image" content="https://rrkevon.github.io/prodassist-landing/assets/phone-02-viewfinder.png" />
+  <meta name="twitter:image" content="https://rrkevon.github.io/prodassist-landing/assets/product-viewfinder.jpg" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
   <script type="application/ld+json">
   {
@@ -24,7 +24,7 @@
     "name": "ProdAssist",
     "operatingSystem": "Android",
     "applicationCategory": "PhotographyApplication",
-    "description": "Manual camera controls, monitoring, HDMI program out, RTMP streaming, Extra Cam mixer, and Windows companion webcam output.",
+    "description": "Manual camera controls, exposure monitoring, depth of field, My Studio live graphics and scenes, Extra Cam switcher, HDMI output, RTMP streaming to up to 8 destinations, and Windows companion webcam output.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -39,7 +39,7 @@
     ],
     "author": {
       "@type": "Organization",
-      "name": "Rozha's Technologies"
+      "name": "Rozha's Tech"
     }
   }
   </script>
@@ -69,7 +69,7 @@
         "name": "Is ProdAssist free?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ProdAssist has a free tier. Optional Pro and Studio subscriptions unlock advanced features. See Google Play for current pricing."
+          "text": "Yes, ProdAssist is free to start, with every camera tool, recording and RTMP streaming. Optional Pro and Studio subscriptions add depth of field, My Studio graphics, more phones and more HDMI options. See Google Play for current pricing."
         }
       },
       {
@@ -93,15 +93,16 @@
   </script>
   <style>
     :root {
-      --bg: #0f1419;
-      --surface: #1a222c;
-      --text: #eef2f7;
-      --muted: #9aa8b8;
-      --accent: #3d9cf0;
-      --accent-dim: #2563a8;
-      --border: rgba(255,255,255,0.08);
+      --bg: #111317;
+      --surface: #1a1d23;
+      --surface-2: #22262e;
+      --text: #f2f3f5;
+      --muted: #a3a9b3;
+      --accent: #ff6b35;
+      --accent-ink: #ff8a5c;
+      --border: rgba(255,255,255,0.09);
       --radius: 14px;
-      --max: 960px;
+      --max: 1080px;
     }
     * { box-sizing: border-box; }
     body {
@@ -111,260 +112,263 @@
       color: var(--text);
       line-height: 1.55;
     }
-    a { color: var(--accent); }
-    a:hover { color: #6bb8ff; }
+    a { color: var(--accent-ink); }
+    a:hover { color: #ffb08f; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
-    header {
-      padding: 1.25rem 0;
-      border-bottom: 1px solid var(--border);
+    header.top { padding: 1.1rem 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+    .brand img { width: 40px; height: 40px; border-radius: 11px; }
+    .top-links { display: flex; gap: 1.1rem; font-size: 0.92rem; }
+    .top-links a { color: var(--muted); text-decoration: none; }
+    .top-links a:hover { color: var(--text); }
+    @media (max-width: 560px) { .top-links { display: none; } }
+    .hero { padding: 3rem 0 2.5rem; display: grid; gap: 2rem; }
+    @media (min-width: 860px) { .hero { grid-template-columns: 0.9fr 1.1fr; align-items: center; } }
+    .kicker { color: var(--accent); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 0.8rem; }
+    h1 { font-size: clamp(2rem, 4.4vw, 2.9rem); line-height: 1.1; margin: 0 0 1rem; letter-spacing: -0.02em; }
+    .lede { color: var(--muted); font-size: 1.07rem; margin: 0 0 1.6rem; max-width: 36rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.9rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.85rem 1.3rem; border-radius: 999px; font-weight: 650; font-size: 0.95rem; text-decoration: none; border: none; cursor: pointer; }
+    .btn-primary { background: var(--accent); color: #1c0d06; }
+    .btn-primary:hover { background: #ff8452; color: #1c0d06; }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid rgba(255,255,255,0.2); }
+    .btn-ghost:hover { color: var(--text); border-color: rgba(255,255,255,0.4); }
+    .note { font-size: 0.86rem; color: var(--muted); margin: 0.4rem 0 0; }
+    .shot { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); background: #000; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    section { border-top: 1px solid var(--border); }
+    section.wrap { padding-top: 3.25rem; padding-bottom: 3.25rem; }
+    section.hero.wrap { padding-top: 3rem; padding-bottom: 2.5rem; }
+    h2 { font-size: 1.6rem; margin: 0 0 0.5rem; letter-spacing: -0.01em; }
+    .section-lede { color: var(--muted); margin: 0 0 1.8rem; max-width: 40rem; }
+    .feature { display: grid; gap: 1.4rem; align-items: center; padding: 1.6rem 0; }
+    .feature + .feature { border-top: 1px dashed var(--border); }
+    @media (min-width: 820px) {
+      .feature { grid-template-columns: 1fr 1.35fr; gap: 2.5rem; }
+      .feature.flip > :first-child { order: 2; }
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-weight: 700;
-      font-size: 1.15rem;
-      color: var(--text);
-      text-decoration: none;
-    }
-    .brand img { width: 44px; height: 44px; border-radius: 12px; }
-    .hero {
-      padding: 2.5rem 0 2rem;
-      display: grid;
-      gap: 2rem;
-    }
-    @media (min-width: 768px) {
-      .hero { grid-template-columns: 1fr 1.1fr; align-items: center; }
-    }
-    h1 {
-      font-size: clamp(1.85rem, 4vw, 2.65rem);
-      line-height: 1.15;
-      margin: 0 0 1rem;
-      letter-spacing: -0.02em;
-    }
-    .lede { color: var(--muted); font-size: 1.05rem; margin: 0 0 1.5rem; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.85rem 1.25rem;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-dim));
-      color: #fff;
-    }
-    .btn-ghost {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .note { font-size: 0.85rem; color: var(--muted); margin: 0.5rem 0 0; }
-    .hero-media {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-width: 0;
-    }
-    .hero-shot {
-      display: block;
-      width: 100%;
-      max-width: 540px;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: contain;
-      object-position: center;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background: #0a0e12;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
-    }
-    section { padding: 2.5rem 0; border-top: 1px solid var(--border); }
-    h2 { font-size: 1.45rem; margin: 0 0 1rem; }
-    .grid-3 {
-      display: grid;
-      gap: 1rem;
-    }
-    @media (min-width: 640px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.15rem;
-    }
-    .card strong { display: block; margin-bottom: 0.35rem; }
-    .card span { color: var(--muted); font-size: 0.9rem; }
-    ul.features { margin: 0; padding-left: 1.2rem; color: var(--muted); }
-    ul.features li { margin-bottom: 0.5rem; }
-    .shots {
-      display: grid;
-      gap: 1rem;
-      margin-top: 1.25rem;
-    }
-    @media (min-width: 640px) { .shots { grid-template-columns: 1fr 1fr; } }
-    .shots img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: contain;
-      background: #0a0e12;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-    }
-    footer {
-      padding: 2rem 0 3rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid var(--border);
-    }
+    .feature h3 { font-size: 1.25rem; margin: 0 0 0.5rem; }
+    .feature p { color: var(--muted); margin: 0 0 0.6rem; }
+    .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); border: 1px solid rgba(255,107,53,0.45); border-radius: 999px; padding: 0.15rem 0.55rem; margin-left: 0.4rem; vertical-align: middle; }
+    .feature ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
+    .feature li { margin-bottom: 0.3rem; }
+    .grid-3 { display: grid; gap: 1rem; }
+    @media (min-width: 720px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; }
+    .card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.93rem; margin: 0; }
+    .card.hl { border-color: rgba(255,107,53,0.5); }
+    .facts { margin: 1.5rem 0 0; padding-left: 1.2rem; color: var(--muted); font-size: 0.92rem; }
+    .facts li { margin-bottom: 0.4rem; }
+    footer { padding: 2rem 0 3rem; text-align: center; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
     footer a { color: var(--muted); }
     .faq { display: grid; gap: 0.65rem; margin: 0; }
-    .faq details {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 0.85rem 1rem;
-    }
-    .faq summary {
-      cursor: pointer;
-      font-weight: 600;
-      list-style: none;
-    }
+    .faq details { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.9rem 1.05rem; }
+    .faq summary { cursor: pointer; font-weight: 600; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; float: right; color: var(--accent); font-weight: 700; }
+    .faq details[open] summary::after { content: "–"; }
     .faq details[open] summary { margin-bottom: 0.5rem; }
     .faq p { margin: 0; color: var(--muted); font-size: 0.95rem; }
   </style>
 </head>
 <body>
-  <header class="wrap">
+  <header class="top wrap">
     <a class="brand" href="#top">
-      <img src="assets/icon-512.png" width="44" height="44" alt="" />
+      <img src="assets/icon-512.png" width="40" height="40" alt="" />
       ProdAssist
     </a>
+    <nav class="top-links" aria-label="Page">
+      <a href="#features">Features</a>
+      <a href="#plans">Plans</a>
+      <a href="#faq">FAQ</a>
+      <a href="#install">Install</a>
+    </nav>
   </header>
 
   <main id="top">
-    <section class="hero wrap">
+    <section class="hero wrap" style="border-top:0;">
       <div>
-        <h1>Your phone as a pro camera — and a PC webcam.</h1>
+        <p class="kicker">Android camera · Live production</p>
+        <h1>Your phone as a pro camera, a live switcher, and a PC webcam.</h1>
         <p class="lede">
-          Manual ISO, shutter, white balance, and focus. Histograms, zebras, and peaking.
-          Beauty, live graphics, Extra Cam mixer, HDMI program out, RTMP, and phone remotes.
-          On Windows, the companion turns whichever phone is on air into a webcam for OBS, Zoom, and Teams.
+          Manual ISO, shutter, white balance and focus, with zebra, false color and waveform to check your exposure.
+          Depth of field, live graphics, a phone switcher, HDMI out and streaming to up to 8 destinations.
+          On Windows, the companion turns your phone into a webcam for OBS, Zoom and Teams.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist" rel="noopener">Get on Google Play</a>
-          <a class="btn btn-ghost" href="https://rozhawebdesigns.com/technologies/Android-testings-rozha-apps/" rel="noopener">Join closed testing</a>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist" rel="noopener">Get it on Google Play</a>
+          <a class="btn btn-ghost" href="https://rozhawebdesigns.com/technologies/prodassist/v3/" rel="noopener">Try it in your browser</a>
         </div>
-        <p class="note">
-          Closed test also available:
-          <a href="https://play.google.com/apps/testing/com.rozhaustech.prodassist" rel="noopener">direct Play opt-in link</a>
-          (after your email is on the tester list).
-        </p>
-        <p class="note" style="margin-top:1rem;">
-          <a href="https://rozhawebdesigns.com/technologies/prodassist/v3/">Full feature guide</a>
-          ·
-          <a href="https://rozhawebdesigns.com/technologies/prodassist/companion/">Windows companion</a>
-          ·
-          <a href="privacy.html">Privacy policy</a>
-        </p>
+        <p class="note">Free to start. Pro and Studio add more when you need it.</p>
       </div>
-      <div class="hero-media">
-        <img class="hero-shot" src="assets/phone-02-viewfinder.png" width="1920" height="1080" alt="ProdAssist manual camera viewfinder on Android" />
+      <div>
+        <img class="shot" src="assets/product-viewfinder.jpg" width="1600" height="727" alt="ProdAssist viewfinder: lens buttons, record button, zoom rocker, and ISO, shutter, white balance and focus controls" />
       </div>
     </section>
 
-    <section class="wrap">
-      <h2>Built for creators and live production</h2>
+    <section class="wrap" id="features">
+      <h2>Everything a shoot needs, on one phone</h2>
+      <p class="section-lede">Built for churches, creators and small crews who want a real production from the phones they already have.</p>
+
+      <div class="feature">
+        <div>
+          <h3>A camera you control</h3>
+          <p>Set ISO, shutter, white balance and focus by hand, or leave any of them on auto. Switch between your phone's real lenses and zoom smoothly with the rocker.</p>
+          <ul>
+            <li>Record up to 4K, in H.264 or HEVC</li>
+            <li>Rec. 709, Flat / Log and wide color profiles, plus creative LUTs</li>
+            <li>A Library to play, share and recover your takes</li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/product-peak.jpg" width="1600" height="727" alt="Focus peaking outlining the sharp edges in red while focusing by hand" loading="lazy" />
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <h3>Depth of field <span class="tag">Pro</span></h3>
+          <p>Keep your speaker sharp and let the room behind them fall softly out of focus, the way a big camera lens does. ProdAssist measures how far away things are, so the blur grows with distance.</p>
+          <ul>
+            <li>Works in the preview, your recordings and your streams</li>
+            <li>Tap to move the focus, and set the blur strength</li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/app-dof.jpg" width="1600" height="720" alt="A preacher in sharp focus with the church behind him softly blurred" loading="lazy" />
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>Check your exposure at a glance</h3>
+          <p>Zebra stripes, focus peaking, false color, a histogram and a waveform, each one tap away in the top bar.</p>
+          <ul>
+            <li>See what's too bright or too dark before you press record</li>
+            <li>Peaking is free on every plan</li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/product-false.jpg" width="1600" height="727" alt="False color showing brightness across a church congregation" loading="lazy" />
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <h3>Live graphics with My Studio <span class="tag">Pro</span></h3>
+          <p>Names, titles, announcements, marquees, images, video, music and QR codes. Drag each one where you want it, save it for next week, and fire it with one tap.</p>
+          <ul>
+            <li>Scenes put a whole screen of graphics on in one tap</li>
+            <li>Choose where they show: the preview, the stream or HDMI</li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/app-studio.jpg" width="1600" height="720" alt="A name lower third and a QR code on the ProdAssist picture" loading="lazy" />
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>Switch between phones with Extra Cam</h3>
+          <p>Turn one phone into a switcher. Other phones on your Wi-Fi join as cameras, and you cut between them with a tap. Any of them can be your wireless mic.</p>
+          <ul>
+            <li>Control a camera phone from another phone, over Wi-Fi or Bluetooth</li>
+            <li>Add a holding slide for the start or the end</li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/product-mixer.jpg" width="1600" height="727" alt="Extra Cam switcher with three phones, one of them on air" loading="lazy" />
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <h3>Go live, everywhere at once</h3>
+          <p>Stream over RTMP to YouTube, Facebook, Twitch, Restream, Kick, Vimeo or your own server, up to 8 destinations at a time. Pick a service and the server address fills in, so you only paste your stream key.</p>
+        </div>
+        <img class="shot" src="assets/product-stream.jpg" width="1600" height="800" alt="A Sunday service streaming live to YouTube, Facebook and a custom RTMP server" loading="lazy" />
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>HDMI out and a PC webcam</h3>
+          <p>Send a clean picture to a TV, monitor or capture card over a USB-C to HDMI adapter. On Windows, the free companion puts your phone into OBS, Zoom or Teams as a webcam.</p>
+          <ul>
+            <li>Pro and Studio add HDMI overlays, Program and Multicam output</li>
+            <li><a href="https://rozhawebdesigns.com/technologies/prodassist/companion/">Get the Windows companion</a></li>
+          </ul>
+        </div>
+        <img class="shot" src="assets/product-hdmi.jpg" width="1600" height="900" alt="A phone running ProdAssist sending a clean picture to a monitor over HDMI" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="wrap" id="plans">
+      <h2>Free to start</h2>
+      <p class="section-lede">Every plan includes the full camera. Subscribe in the app through Google Play; see the store for current prices.</p>
       <div class="grid-3">
         <div class="card">
-          <strong>Camera you control</strong>
-          <span>Exposure, monitoring, recording, and going live from one app.</span>
+          <h3>Free</h3>
+          <p>Every camera tool, recording and RTMP streaming. Extra Cam with 1 Wi-Fi phone, the companion with 2 phones, and a clean HDMI picture.</p>
+        </div>
+        <div class="card hl">
+          <h3>Pro</h3>
+          <p>Adds depth of field, My Studio graphics and scenes, HDMI modes and overlays, your own intro, outro and watermark, full remote control, a Bluetooth remote, 2 Wi-Fi phones and 4 companion phones.</p>
         </div>
         <div class="card">
-          <strong>Mixer &amp; HDMI</strong>
-          <span>Extra cameras, overlays, and clean feeds to a display or stream.</span>
-        </div>
-        <div class="card">
-          <strong>Webcam on your PC</strong>
-          <span>Switch phones in the companion; output to any desktop app.</span>
+          <h3>Studio</h3>
+          <p>Adds HDMI Program and Multicam output, and no limit on Wi-Fi and companion phones.</p>
         </div>
       </div>
-      <ul class="features" style="margin-top:1.5rem;">
-        <li>Free tier with optional <strong>Pro</strong> and <strong>Studio</strong> subscriptions</li>
-        <li>Package: <code>com.rozhaustech.prodassist</code> · by Rozha&apos;s Technologies</li>
-        <li>Not designed for children — camera and microphone app</li>
+      <ul class="facts">
+        <li>Package: <code>com.rozhaustech.prodassist</code> · by Rozha&apos;s Tech</li>
+        <li>Not designed for children: a camera and microphone app</li>
       </ul>
-    </section>
-
-    <section class="wrap">
-      <h2>Screenshots</h2>
-      <div class="shots">
-        <img src="assets/phone-01-hero.png" alt="ProdAssist app overview" loading="lazy" />
-        <img src="assets/phone-07-companion.png" alt="Windows companion integration" loading="lazy" />
-      </div>
     </section>
 
     <section class="wrap" id="faq">
       <h2>Frequently asked questions</h2>
-      <div class="faq">
+      <div class="faq" style="margin-top:1.2rem;">
         <details>
           <summary>Does ProdAssist work with OBS?</summary>
-          <p>Yes. Install the Windows companion, put a phone on air in ProdAssist, and the companion exposes that feed as a virtual webcam that OBS (and other desktop apps) can select.</p>
+          <p>Yes. Install the Windows companion, put a phone on air in ProdAssist, and the companion shows that phone as a webcam that OBS and other desktop apps can pick like any other camera.</p>
         </details>
         <details>
           <summary>Can I use my Android phone as a webcam for Zoom or Teams?</summary>
-          <p>Yes. The Windows companion outputs the active ProdAssist phone as a webcam for Zoom, Microsoft Teams, and similar meeting apps.</p>
+          <p>Yes. The Windows companion shows your ProdAssist phone as a webcam in Zoom, Microsoft Teams and similar meeting apps.</p>
         </details>
         <details>
           <summary>Is ProdAssist free?</summary>
-          <p>There is a free tier. Optional Pro and Studio subscriptions unlock advanced features—see Google Play for current pricing.</p>
+          <p>Yes, it's free to start, with every camera tool, recording and RTMP streaming. Optional Pro and Studio subscriptions add depth of field, My Studio graphics, more phones and more HDMI options. See Google Play for current prices.</p>
         </details>
         <details>
           <summary>Does it work on iPhone?</summary>
-          <p>ProdAssist is Android-only. The companion app is for Windows PCs; there is no iOS version at this time.</p>
+          <p>ProdAssist is for Android. The companion is for Windows PCs. There is no iPhone version at this time.</p>
         </details>
         <details>
-          <summary>RTMP, HDMI, and manual camera controls?</summary>
-          <p>ProdAssist includes manual ISO, shutter, white balance, and focus, plus monitoring (histogram, zebras, peaking), RTMP streaming, and HDMI program output on supported devices.</p>
+          <summary>Can it stream over RTMP and send HDMI?</summary>
+          <p>Yes. ProdAssist streams over RTMP to up to 8 destinations at once, such as YouTube, Facebook and Twitch, and sends a clean picture over HDMI on phones with USB-C video out.</p>
         </details>
         <details>
-          <summary>Public Play vs closed testing?</summary>
-          <p>Use the main Google Play button when the public listing is available. For closed testing, join the Rozha tester list first, then open the Play testing link with the same Google account as on your phone.</p>
+          <summary>Can I blur the background?</summary>
+          <p>Yes, with Pro. Depth of field keeps your subject sharp and softens what's behind them, more the further away it is, in the preview, recordings and streams.</p>
         </details>
       </div>
     </section>
 
-    <section class="wrap">
+    <section class="wrap" id="install">
       <h2>Install</h2>
-      <p class="lede" style="margin-bottom:1rem;">
-        Prefer the public store when available. If you are joining our closed test, use the Rozha opt-in form
-        (same Google account as on your phone), then open the testing link Google Play sends you.
+      <p class="section-lede" style="margin-bottom:1.2rem;">
+        Get ProdAssist from Google Play. If you are joining our closed test, sign up with the same Google account as on your phone, then open the testing link Google Play sends you.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist" rel="noopener">Google Play</a>
-        <a class="btn btn-ghost" href="https://rozhawebdesigns.com/technologies/Android-testings-rozha-apps/" rel="noopener">Tester signup (Rozha apps)</a>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rozhaustech.prodassist" rel="noopener">Get it on Google Play</a>
+        <a class="btn btn-ghost" href="https://rozhawebdesigns.com/technologies/Android-testings-rozha-apps/" rel="noopener">Tester signup</a>
       </div>
+      <p class="note">Already on the tester list? <a href="https://play.google.com/apps/testing/com.rozhaustech.prodassist" rel="noopener">Open the Play testing link</a>.</p>
     </section>
   </main>
 
   <footer class="wrap">
     <p>
-      <a href="https://rozhawebdesigns.com/technologies/">Rozha&apos;s Technologies</a>
+      <a href="https://rozhawebdesigns.com/technologies/">Rozha&apos;s Tech</a>
       ·
-      <a href="mailto:rozharichardson@gmail.com">rozharichardson@gmail.com</a>
+      <a href="https://rozhawebdesigns.com/technologies/prodassist/v3/">Full feature guide</a>
+      ·
+      <a href="https://rozhawebdesigns.com/technologies/prodassist/v3/terms.html">Terms of Use</a>
+      ·
+      <a href="privacy.html">Privacy policy</a>
     </p>
-    <p style="margin-top:0.75rem;">
-      Source code is private. This page is the public home for ProdAssist on GitHub Pages.
-    </p>
+    <p style="margin-top:0.75rem;">The source code is private. This page is the public home for ProdAssist on GitHub Pages.</p>
   </footer>
 </body>
 </html>
